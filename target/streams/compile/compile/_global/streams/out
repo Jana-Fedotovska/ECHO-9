@@ -1,11 +1,17 @@
-[0m[[0m[31merror[0m] [0m[0m[31m[31m-- [E040] Syntax Error: C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala:126:4 [0m[0m[0m
-[0m[[0m[31merror[0m] [0m[0m[31m126 |[0m    [33mcase[0m [31m"6"[0m =>[0m
-[0m[[0m[31merror[0m] [0m[0m[31m[31m    |[0m    ^^^^[0m[0m
-[0m[[0m[31merror[0m] [0m[0m[31m    |[0m    unindent expected, but 'case' found[0m
-[0m[[0m[31merror[0m] [0m[0m[31m[31m-- [E103] Syntax Error: C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala:129:4 [0m[0m[0m
-[0m[[0m[31merror[0m] [0m[0m[31m129 |[0m    [33mcase[0m _ =>[0m
-[0m[[0m[31merror[0m] [0m[0m[31m[31m    |[0m    ^^^^[0m[0m
-[0m[[0m[31merror[0m] [0m[0m[31m    |[0m    Illegal start of toplevel definition[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m-- [E103] Syntax Error: C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala:42:0 [0m[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m42 |[0ms[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m   |[0m^[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0mIllegal start of toplevel definition[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m longer explanation available when compiling with `-explain`[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m-- [E120] Naming Error: C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala:156:6 [0m[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m156 |[0m  [33mdef[0m [36mdescribeRoom[0m([36mroom[0m: [35mRoom[0m): [35mString[0m = {[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m    |[0m      ^[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0mDouble definition:[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0mdef describeRoom(room: Room): String in [33mobject[0m [35mGameLogic[0m at line 102 and[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0mdef describeRoom(room: Room): String in [33mobject[0m [35mGameLogic[0m at line 156[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0mhave the same type after erasure.[0m
 [0m[[0m[31merror[0m] [0m[0m[31m    |[0m[0m
-[0m[[0m[31merror[0m] [0m[0m[31m    |[0m longer explanation available when compiling with `-explain`[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0mConsider adding a @targetName annotation to one of the conflicting definitions[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0mfor disambiguation.[0m
 [0m[[0m[31merror[0m] [0m[0mtwo errors found[0m

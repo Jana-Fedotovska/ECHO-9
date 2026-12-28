@@ -1,13 +1,19 @@
+
 object Puzzles {
 
   val energyCells: List[Int] = List(15, 25, 40, 10)
+
+  val targetEnergy: Int = 50
 
   def totalEnergy(cells: List[Int]): Int = {
     cells.foldLeft(0)(_ + _)
   }
 
   def isValidCombination(cells: List[Int]): Boolean = {
-    totalEnergy(cells) == 50
+    cells.nonEmpty &&
+    cells.distinct.size == cells.size &&
+    cells.forall(energyCells.contains) &&
+    totalEnergy(cells) == targetEnergy
   }
 
   def findCombinations(
@@ -33,12 +39,3 @@ object Puzzles {
   }
 }
 
-@main def testReactorPuzzle(): Unit = {
-  val solutions =
-    Puzzles.findCombinations(Puzzles.energyCells, 50)
-
-  println("=== ECHO-9 REACTOR PUZZLE ===")
-  println("Valid energy combinations:")
-
-  solutions.foreach(println)
-}

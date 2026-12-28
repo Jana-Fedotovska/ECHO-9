@@ -4,6 +4,10 @@
 [0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\Jana\Desktop\fp\ECHO-9\target\scala-3.3.6\classes\Action$$anon$2.class[0m
 [0m[[0m[0mdebug[0m] [0m[0m	Action$.class[0m
 [0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\Jana\Desktop\fp\ECHO-9\target\scala-3.3.6\classes\Action$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Action$ActivateReactor$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\Jana\Desktop\fp\ECHO-9\target\scala-3.3.6\classes\Action$ActivateReactor$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Action$ActivateReactor.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\Jana\Desktop\fp\ECHO-9\target\scala-3.3.6\classes\Action$ActivateReactor.class[0m
 [0m[[0m[0mdebug[0m] [0m[0m	Action.class[0m
 [0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\Jana\Desktop\fp\ECHO-9\target\scala-3.3.6\classes\Action.class[0m
 [0m[[0m[0mdebug[0m] [0m[0m	Action.tasty[0m
@@ -28,12 +32,6 @@
 [0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\Jana\Desktop\fp\ECHO-9\target\scala-3.3.6\classes\Main$package.tasty[0m
 [0m[[0m[0mdebug[0m] [0m[0m	Puzzles$.class[0m
 [0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\Jana\Desktop\fp\ECHO-9\target\scala-3.3.6\classes\Puzzles$.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Puzzles$package$.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\Jana\Desktop\fp\ECHO-9\target\scala-3.3.6\classes\Puzzles$package$.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Puzzles$package.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\Jana\Desktop\fp\ECHO-9\target\scala-3.3.6\classes\Puzzles$package.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Puzzles$package.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\Jana\Desktop\fp\ECHO-9\target\scala-3.3.6\classes\Puzzles$package.tasty[0m
 [0m[[0m[0mdebug[0m] [0m[0m	Puzzles.class[0m
 [0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\Jana\Desktop\fp\ECHO-9\target\scala-3.3.6\classes\Puzzles.class[0m
 [0m[[0m[0mdebug[0m] [0m[0m	Puzzles.tasty[0m
@@ -50,8 +48,4 @@
 [0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\Jana\Desktop\fp\ECHO-9\target\scala-3.3.6\classes\runEcho9.class[0m
 [0m[[0m[0mdebug[0m] [0m[0m	runEcho9.tasty[0m
 [0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\Jana\Desktop\fp\ECHO-9\target\scala-3.3.6\classes\runEcho9.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	testReactorPuzzle.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\Jana\Desktop\fp\ECHO-9\target\scala-3.3.6\classes\testReactorPuzzle.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	testReactorPuzzle.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\Jana\Desktop\fp\ECHO-9\target\scala-3.3.6\classes\testReactorPuzzle.tasty[0m
 [0m[[0m[0mdebug[0m] [0m[0mDone packaging.[0m

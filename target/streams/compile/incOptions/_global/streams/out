@@ -76,15 +76,12 @@
 [0m[[0m[0mdebug[0m] [0m[0mRegistering generated classes:[0m
 [0m[[0m[0mdebug[0m] [0m[0m	Room$$anon$1.class[0m
 [0m[[0m[0mdebug[0m] [0m[0m	Main$package.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Puzzles$package.class[0m
 [0m[[0m[0mdebug[0m] [0m[0m	Action$.class[0m
 [0m[[0m[0mdebug[0m] [0m[0m	Room$.class[0m
 [0m[[0m[0mdebug[0m] [0m[0m	GameState.class[0m
 [0m[[0m[0mdebug[0m] [0m[0m	Puzzles.class[0m
 [0m[[0m[0mdebug[0m] [0m[0m	GameLogic.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Puzzles$package$.class[0m
 [0m[[0m[0mdebug[0m] [0m[0m	Puzzles$.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	testReactorPuzzle.class[0m
 [0m[[0m[0mdebug[0m] [0m[0m	GameState$.class[0m
 [0m[[0m[0mdebug[0m] [0m[0m	GameLogic$.class[0m
 [0m[[0m[0mdebug[0m] [0m[0m	Main$package$.class[0m
@@ -92,17 +89,16 @@
 [0m[[0m[0mdebug[0m] [0m[0m	Room.class[0m
 [0m[[0m[0mdebug[0m] [0m[0m	runEcho9.class[0m
 [0m[[0m[0mdebug[0m] [0m[0m	Action$$anon$2.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Action$ActivateReactor.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Action$ActivateReactor$.class[0m
 [0m[[0m[0mdebug[0m] [0m[0m	Room$$anon$1.tasty[0m
 [0m[[0m[0mdebug[0m] [0m[0m	Main$package.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Puzzles$package.tasty[0m
 [0m[[0m[0mdebug[0m] [0m[0m	Action$.tasty[0m
 [0m[[0m[0mdebug[0m] [0m[0m	Room$.tasty[0m
 [0m[[0m[0mdebug[0m] [0m[0m	GameState.tasty[0m
 [0m[[0m[0mdebug[0m] [0m[0m	Puzzles.tasty[0m
 [0m[[0m[0mdebug[0m] [0m[0m	GameLogic.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Puzzles$package$.tasty[0m
 [0m[[0m[0mdebug[0m] [0m[0m	Puzzles$.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	testReactorPuzzle.tasty[0m
 [0m[[0m[0mdebug[0m] [0m[0m	GameState$.tasty[0m
 [0m[[0m[0mdebug[0m] [0m[0m	GameLogic$.tasty[0m
 [0m[[0m[0mdebug[0m] [0m[0m	Main$package$.tasty[0m
@@ -110,4 +106,6 @@
 [0m[[0m[0mdebug[0m] [0m[0m	Room.tasty[0m
 [0m[[0m[0mdebug[0m] [0m[0m	runEcho9.tasty[0m
 [0m[[0m[0mdebug[0m] [0m[0m	Action$$anon$2.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Action$ActivateReactor.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Action$ActivateReactor$.tasty[0m
 [0m[[0m[0mdebug[0m] [0m[0mRemoving the temporary directory used for backing up class files: C:\Users\Jana\Desktop\fp\ECHO-9\target\scala-3.3.6\classes.bak[0m

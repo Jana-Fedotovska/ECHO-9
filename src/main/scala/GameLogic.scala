@@ -1,96 +1,155 @@
-object GameLogic:
+object GameLogic {
 
-    def moveToRoom(
-    state: GameState,
-    destination: Room
-    ): GameState =
-     if state.room == destination then
-    state
-     else if state.oxygen <= 0 then
-    state
-        else if canEnter(state, destination) then
-    state.copy(
-      room = destination,
-      oxygen = math.max(0, state.oxygen - 5)
-    )
-        else
-    state
-        
-
-    def canEnter(
-        state: GameState,
-        destination: Room
-    ): Boolean =
-
-        destination match
-        case Room.CryoChamber => true
-        case Room.Laboratory  => true
-
-        case Room.Reactor =>
-            hasItem(state, "Keycard") && state.oxygen >= 20
-
-        case Room.EscapePod =>
-            false
-
-    def addItem(
-        state: GameState,
-        item: String
-    ): GameState =
-        state.copy(inventory = state.inventory + item)
-
-    def isAlive(state: GameState): Boolean =
-    state.oxygen > 0
-
-    def hasItem(
-        state: GameState,
-        item: String
-    ): Boolean =
+  // Check whether the player has an item
+  def hasItem(
+      state: GameState,
+      item: String
+  ): Boolean = {
     state.inventory.contains(item)
+  }
 
-    def restoreOxygen(state: GameState): GameState =
-        state.copy(
-        oxygen = math.min(100, state.oxygen + 20)
+  // Add an item without modifying the original state
+  def addItem(
+      state: GameState,
+      item: String
+  ): GameState = {
+    state.copy(
+      inventory = state.inventory + item
     )
+  }
 
-    def collectOxygenTank(state: GameState): GameState =
-        if hasItem(state, "Oxygen Tank") then
-            state
-        else
-            restoreOxygen(addItem(state, "Oxygen Tank")
+  // Restore oxygen, maximum 100%
+  def restoreOxygen(state: GameState): GameState = {
+    state.copy(
+      oxygen = math.min(100, state.oxygen + 20)
     )
+  }
 
-    def update(
-        state: GameState,
-        action: Action
-    ): GameState =
-        action match
-            case Action.CollectKeycard =>
-                if state.room == Room.Laboratory then
-                    addItem(state, "Keycard")
-                else
-                    state
+  // Oxygen tank can be collected only once
+  def collectOxygenTank(state: GameState): GameState = {
+    if (
+      state.room != Room.Laboratory ||
+      hasItem(state, "Oxygen Tank")
+    ) {
+      state
+    } else {
+      restoreOxygen(addItem(state, "Oxygen Tank"))
+    }
+  }
 
-            case Action.EnterReactor =>
-                moveToRoom(state, Room.Reactor)
+  // Check access permissions
+  def canEnter(
+      state: GameState,
+      destination: Room
+  ): Boolean = {
 
-            case _ =>
-                state
+    destination match {
+      case Room.CryoChamber =>
+        true
 
-    def activateReactor(
-        state: GameState,
-        selectedCells: List[Int]
-    ): GameState =
+      case Room.Laboratory =>
+        true
 
-        val validSelection =
-            selectedCells.nonEmpty &&
-            selectedCells.distinct.size == selectedCells.size &&
-            selectedCells.forall(Puzzles.energyCells.contains)
+      case Room.Reactor =>
+        hasItem(state, "Keycard") &&
+        state.oxygen >= 20
 
-        if state.room == Room.Reactor &&
-            !state.reactorOnline &&
-            validSelection &&
-            Puzzles.isValidCombination(selectedCells)
-        then
-            state.copy(reactorOnline = true)
-        else
-            state
+      case Room.EscapePod =>
+        state.room == Room.Reactor &&
+        state.reactorOnline &&
+        state.oxygen > 5
+    }
+  }
+
+  // Move to a room and consume oxygen
+  def moveToRoom(
+      state: GameState,
+      destination: Room
+  ): GameState = {
+
+    if (
+      state.room == destination ||
+      state.oxygen <= 0 ||
+      !canEnter(state, destination)
+    ) {
+      state
+    } else {
+      state.copy(
+        room = destination,
+        oxygen = math.max(0, state.oxygen - 5)
+      )
+    }
+  }
+
+  // Activate reactor using a valid energy combination
+  def activateReactor(
+      state: GameState,
+      selectedCells: List[Int]
+  ): GameState = {
+
+    if (
+      state.room == Room.Reactor &&
+      !state.reactorOnline &&
+      Puzzles.isValidCombination(selectedCells)
+    ) {
+      state.copy(reactorOnline = true)
+    } else {
+      state
+    }
+  }
+
+  // Description depends on the current room
+  def describeRoom(room: Room): String = {
+
+    room match {
+      case Room.CryoChamber =>
+        "You wake up in a damaged cryogenic chamber."
+
+      case Room.Laboratory =>
+        "Strange biological samples surround you. " +
+          "A security terminal is flashing."
+
+      case Room.Reactor =>
+        "The reactor is surrounded by damaged " +
+          "energy cells and warning lights."
+
+      case Room.EscapePod =>
+        "You have reached the emergency escape pod."
+    }
+  }
+
+  // Main functional state transition
+  def update(
+      state: GameState,
+      action: Action
+  ): GameState = {
+
+    action match {
+
+      case Action.CollectKeycard =>
+        if (state.room == Room.Laboratory) {
+          addItem(state, "Keycard")
+        } else {
+          state
+        }
+
+      case Action.CollectOxygenTank =>
+        collectOxygenTank(state)
+
+      case Action.EnterLaboratory =>
+        moveToRoom(state, Room.Laboratory)
+
+      case Action.EnterReactor =>
+        moveToRoom(state, Room.Reactor)
+
+      case Action.EnterEscapePod =>
+        moveToRoom(state, Room.EscapePod)
+
+      case Action.ActivateReactor(cells) =>
+        activateReactor(state, cells)
+
+      case _ =>
+        state
+    }
+  }
+}

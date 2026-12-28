@@ -1,8 +1,19 @@
-enum Room:
-    case CryoChamber
-    case Laboratory
-    case Reactor
-    case EscapePod
+
+enum Room {
+  case CryoChamber, Laboratory, Reactor, EscapePod
+}
+
+enum Action {
+  case InspectRoom
+  case CollectKeycard
+  case CollectOxygenTank
+  case EnterLaboratory
+  case EnterReactor
+  case EnterEscapePod
+  case CheckInventory
+  case ExitGame
+  case ActivateReactor(cells: List[Int])
+}
 
 case class GameState(
     room: Room,
@@ -10,11 +21,3 @@ case class GameState(
     inventory: Set[String],
     reactorOnline: Boolean = false
 )
-
-enum Action:
-  case InspectRoom
-  case CollectKeycard
-  case EnterReactor
-  case CheckInventory
-  case ActivateReactor
-  case ExitGame
