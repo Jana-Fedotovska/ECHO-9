@@ -2896,3 +2896,911 @@ INFO: Unsupported notification method: $/setTrace
 2026.12.28 20:35:22 INFO  Started: Metals version 1.6.9 in folders 'C:\Users\Jana\Desktop\fp\ECHO-9' for client Visual Studio Code 1.151.1.
 2026.12.28 20:35:22 INFO  Memory monitor started
 2026.12.28 20:35:28 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.12.28 20:35:38 INFO  running 'C:\Users\Jana\AppData\Local\Coursier\cache\arc\https\github.com\adoptium\temurin21-binaries\releases\download\jdk-21.0.13%252B9\OpenJDK21U-jdk_x64_windows_hotspot_21.0.13_9.zip\jdk-21.0.13+9\bin\java.exe -Djline.terminal=jline.UnsupportedTerminal -Dsbt.log.noformat=true -Dfile.encoding=UTF-8 -jar C:\Users\Jana\AppData\Local\Temp\metals227099694183133258\sbt-launch.jar -Dbloop.export-jar-classifiers=sources -Dbloop.export-meta-build=true bloopInstall'
+2026.12.28 20:35:38 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\project\metals.sbt. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:35:38 WARN  no build target for: C:\Users\Jana\Desktop\fp\ECHO-9\project\metals.sbt
+2026.12.28 20:35:38 WARN  no build target for: C:\Users\Jana\Desktop\fp\ECHO-9\project\project\metals.sbt
+2026.12.28 20:35:39 ERROR [info] waiting for lock on C:\Users\Jana\.sbt\boot\sbt.boot.lock to be available...
+2026.12.28 20:35:47 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\project\project\metals.sbt. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:36:34 INFO  sbt thinks that server is already booting because of this exception:
+2026.12.28 20:36:34 ERROR sbt.internal.ServerAlreadyBootingException: java.io.IOException: Could not create lock for \\.\pipe\sbt-load-8231886761839296602_lock, error 5
+2026.12.28 20:36:34 ERROR 	at sbt.internal.BootServerSocket.newSocket(BootServerSocket.java:357)
+2026.12.28 20:36:34 ERROR 	at sbt.internal.BootServerSocket.<init>(BootServerSocket.java:296)
+2026.12.28 20:36:34 ERROR 	at sbt.xMain$.getSocketOrExit(Main.scala:153)
+2026.12.28 20:36:34 ERROR 	at sbt.xMain$.bootServerSocket$lzycompute$1(Main.scala:79)
+2026.12.28 20:36:34 ERROR 	at sbt.xMain$.bootServerSocket$1(Main.scala:79)
+2026.12.28 20:36:34 ERROR 	at sbt.xMain$.withStreams$1(Main.scala:87)
+2026.12.28 20:36:34 ERROR 	at sbt.xMain$.run(Main.scala:124)
+2026.12.28 20:36:34 ERROR 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+2026.12.28 20:36:34 ERROR 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+2026.12.28 20:36:34 ERROR 	at sbt.internal.XMainConfiguration.run(XMainConfiguration.java:59)
+2026.12.28 20:36:34 ERROR 	at sbt.xMain.run(Main.scala:48)
+2026.12.28 20:36:34 ERROR 	at xsbt.boot.Launch$.$anonfun$run$1(Launch.scala:149)
+2026.12.28 20:36:34 ERROR 	at xsbt.boot.Launch$.withContextLoader(Launch.scala:176)
+2026.12.28 20:36:34 ERROR 	at xsbt.boot.Launch$.run(Launch.scala:149)
+2026.12.28 20:36:34 ERROR 	at xsbt.boot.Launch$.$anonfun$apply$1(Launch.scala:44)
+2026.12.28 20:36:34 ERROR 	at xsbt.boot.Launch$.launch(Launch.scala:159)
+2026.12.28 20:36:34 ERROR 	at xsbt.boot.Launch$.apply(Launch.scala:44)
+2026.12.28 20:36:34 ERROR 	at xsbt.boot.Launch$.apply(Launch.scala:21)
+2026.12.28 20:36:34 ERROR 	at xsbt.boot.Boot$.runImpl(Boot.scala:78)
+2026.12.28 20:36:34 ERROR 	at xsbt.boot.Boot$.run(Boot.scala:73)
+2026.12.28 20:36:34 ERROR 	at xsbt.boot.Boot$.main(Boot.scala:21)
+2026.12.28 20:36:34 ERROR 	at xsbt.boot.Boot.main(Boot.scala)
+2026.12.28 20:36:34 ERROR Caused by: java.io.IOException: Could not create lock for \\.\pipe\sbt-load-8231886761839296602_lock, error 5
+2026.12.28 20:36:34 ERROR 	at org.scalasbt.ipcsocket.Win32NamedPipeServerSocket.<init>(Win32NamedPipeServerSocket.java:129)
+2026.12.28 20:36:34 ERROR 	at org.scalasbt.ipcsocket.Win32NamedPipeServerSocket.<init>(Win32NamedPipeServerSocket.java:48)
+2026.12.28 20:36:34 ERROR 	at sbt.internal.BootServerSocket.newSocket(BootServerSocket.java:351)
+2026.12.28 20:36:34 ERROR 	... 21 more
+2026.12.28 20:36:34 INFO  time: ran 'sbt bloopInstall' in 56s
+2026.12.28 20:36:34 ERROR sbt command failed: C:\Users\Jana\AppData\Local\Coursier\cache\arc\https\github.com\adoptium\temurin21-binaries\releases\download\jdk-21.0.13%252B9\OpenJDK21U-jdk_x64_windows_hotspot_21.0.13_9.zip\jdk-21.0.13+9\bin\java.exe -Djline.terminal=jline.UnsupportedTerminal -Dsbt.log.noformat=true -Dfile.encoding=UTF-8 -jar C:\Users\Jana\AppData\Local\Temp\metals227099694183133258\sbt-launch.jar -Dbloop.export-jar-classifiers=sources -Dbloop.export-meta-build=true bloopInstall
+2026.12.28 20:42:33 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:42:33 WARN  no build target for: C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala
+2026.12.28 20:42:33 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:42:34 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:42:34 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+Dec 28, 2026 8:42:34 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1
+2026.12.28 20:42:36 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:42:36 INFO  time: code lens generation in 2.17s
+2026.12.28 20:42:38 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:42:46 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:42:46 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:42:47 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:42:47 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:42:47 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:42:49 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:42:49 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:42:51 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:42:51 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:42:51 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:42:51 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:42:52 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:44:10 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:44:11 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:44:11 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:44:12 WARN  no build target for: C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala
+2026.12.28 20:44:12 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:44:11 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:44:39 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:44:42 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:44:42 WARN  no build target for: C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala
+2026.12.28 20:44:42 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+Dec 28, 2026 8:44:42 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 34
+2026.12.28 20:44:42 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:44:42 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:44:44 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:44:44 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:44:49 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:44:51 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:44:54 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:44:54 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:44:54 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:44:54 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:44:55 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:44:55 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:44:55 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:44:55 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:44:55 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:44:56 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:45:00 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:45:00 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:45:00 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:45:15 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:45:33 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:45:33 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:45:33 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:45:33 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:45:34 INFO  time: code lens generation in 1.01s
+2026.12.28 20:45:34 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:45:34 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:45:34 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:45:34 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:45:34 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:45:35 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:45:35 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:45:37 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+Exception in thread "pool-44-thread-1" java.lang.InterruptedException
+	at scala.meta.internal.metals.FutureCancelToken.checkCanceled(FutureCancelToken.scala:29)
+	at scala.meta.internal.pc.CompilerAccess.onCompilerJobQueue$$anonfun$1(CompilerAccess.scala:208)
+	at scala.meta.internal.pc.CompilerJobQueue$Job.run(CompilerJobQueue.scala:153)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026.12.28 20:45:37 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:45:37 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:45:37 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:45:38 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:45:38 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:45:40 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:45:40 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:45:40 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:45:41 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:45:40 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:45:45 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:45:45 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:45:45 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:45:46 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:45:46 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:45:49 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:45:53 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:45:53 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:45:53 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:06 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:06 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:06 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:07 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:07 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:07 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:08 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:08 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:08 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:08 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:10 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:10 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:10 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:10 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:10 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:11 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:11 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:11 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:11 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:11 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:11 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:12 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:12 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:12 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:17 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:18 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:18 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:19 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:19 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:19 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:19 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:19 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:21 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:21 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:24 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:24 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:25 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:24 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:24 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:25 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:24 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:25 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:24 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:24 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:26 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:26 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:26 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:26 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:26 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:26 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:27 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:27 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:27 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:40 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:40 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:40 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:40 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:43 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:44 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:44 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:44 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:44 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:44 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:47 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:47 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:48 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:48 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:47 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:48 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:48 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:56 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:56 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:56 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:56 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:56 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:57 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:57 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:58 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:58 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:58 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:58 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:58 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:58 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:46:58 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:47:00 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:47:00 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:47:00 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:47:00 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:47:00 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:47:00 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:47:04 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:47:04 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:47:05 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:47:05 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:47:05 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:47:05 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:47:05 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:47:12 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:47:13 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:47:12 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:47:13 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:47:12 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:47:14 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:47:14 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:47:14 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:47:14 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+Dec 28, 2026 8:47:14 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 325
+2026.12.28 20:47:14 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:47:14 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:47:14 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:47:15 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:47:15 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:47:15 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:47:16 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:47:39 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:51:18 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:51:24 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:51:24 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:51:26 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:51:26 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:51:26 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:51:26 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:51:27 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:51:27 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:51:26 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:51:50 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:51:51 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:51:51 WARN  no build target for: C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala
+2026.12.28 20:51:51 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:51:51 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:51:51 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:00 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:00 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:01 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:00 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:01 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:01 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:02 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:01 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:02 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:02 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:03 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:03 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:03 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:03 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:03 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:03 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:03 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:04 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:03 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:04 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:05 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:04 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:04 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:04 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:05 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:04 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:06 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:06 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:06 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:06 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:07 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:07 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+Dec 28, 2026 8:52:07 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 406
+2026.12.28 20:52:07 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:07 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:07 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:08 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:09 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:09 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:12 ERROR scalafmt: [3.11.5] C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala:1: error: [dialect scala213] `;` expected but `:` found
+object GameLogic:
+                ^
+2026.12.28 20:52:12 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:15 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:18 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:18 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:20 ERROR scalafmt: [3.11.5] C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala:1: error: [dialect scala213] `;` expected but `:` found
+object GameLogic:
+                ^
+2026.12.28 20:52:20 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:22 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:22 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:22 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:22 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:23 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:23 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:23 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:23 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:23 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:24 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:24 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:24 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:24 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:24 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:25 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:25 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:25 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:25 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:25 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:26 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:25 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:52:26 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:53:41 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:53:43 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:53:43 WARN  no build target for: C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala
+2026.12.28 20:53:43 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:53:44 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:53:45 WARN  no build target for: C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala
+2026.12.28 20:53:45 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:53:46 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:53:46 WARN  no build target for: C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala
+2026.12.28 20:53:46 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:53:46 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:53:47 WARN  no build target for: C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala
+2026.12.28 20:53:47 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:56:21 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\build.sbt. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:56:21 WARN  no build target for: C:\Users\Jana\Desktop\fp\ECHO-9\build.sbt
+2026.12.28 20:56:21 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:56:21 INFO  skipping build import with status 'Failed'
+2026.12.28 21:01:11 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:01:16 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:01:21 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:01:21 WARN  no build target for: C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala
+2026.12.28 21:01:21 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:01:27 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:02:10 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:02:21 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:02:21 WARN  no build target for: C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala
+2026.12.28 21:02:21 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:02:49 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:54:38 WARN  no build target for: C:\Users\Jana\Desktop\fp\ECHO-9\build.sbt
+2026.12.28 21:54:38 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:54:38 INFO  skipping build import with status 'Failed'
+2026.12.28 21:54:40 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:54:57 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:54:57 WARN  no build target for: C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala
+2026.12.28 21:54:57 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:54:57 WARN  Could not find semantic tokens for: file:///C:/Users/Jana/Desktop/fp/ECHO-9/src/main/scala/Puzzles.scala
+2026.12.28 21:54:58 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:54:58 WARN  Could not find semantic tokens for: file:///C:/Users/Jana/Desktop/fp/ECHO-9/src/main/scala/Puzzles.scala
+2026.12.28 21:55:02 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:55:02 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:55:02 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:55:02 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:55:03 WARN  no build target for: C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala
+2026.12.28 21:55:04 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:55:19 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:55:19 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:55:20 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:55:20 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:55:21 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:55:20 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:55:21 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:55:21 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:55:21 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:55:22 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:55:23 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:55:23 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:55:23 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:55:23 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:55:57 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:55:59 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:55:59 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:55:59 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:00 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:00 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:02 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:02 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:02 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:03 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:02 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:03 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:04 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:04 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:04 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:07 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:07 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:08 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:08 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:08 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:08 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:08 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:08 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:09 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:09 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:09 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:10 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:10 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:11 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:11 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:11 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:15 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:16 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:22 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:22 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:22 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:23 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:23 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:23 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:23 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:24 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:24 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:25 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:25 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:24 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:24 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:25 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:25 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:29 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:31 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:31 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:32 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:32 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:31 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:31 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:32 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:32 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:33 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:56:33 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:57:13 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:57:13 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:57:14 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:57:14 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:57:14 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:57:15 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:57:15 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:57:15 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:57:15 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:57:15 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:57:16 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:57:16 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:57:17 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:57:16 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:57:17 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:57:24 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 21:58:12 WARN  no build target for: C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala
+2026.12.28 21:58:12 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:00:29 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:00:30 ERROR scalafmt: [3.11.5] C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala:1: error: [dialect scala213] `;` expected but `:` found
+object Puzzles:
+              ^
+2026.12.28 22:00:48 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+Dec 28, 2026 10:00:48 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 745
+2026.12.28 22:00:48 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:00:48 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:00:48 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+Dec 28, 2026 10:00:48 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 749
+2026.12.28 22:00:48 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:00:48 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:00:48 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:00:49 WARN  no build target for: C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala
+2026.12.28 22:00:49 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Puzzles.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:02:07 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:02:07 WARN  no build target for: C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala
+2026.12.28 22:02:07 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala. Using presentation compiler with project's scala-library version: 3.3.8
+Dec 28, 2026 10:02:07 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 764
+2026.12.28 22:02:07 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:02:07 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:02:07 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:02:08 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:02:21 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:02:21 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:02:21 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:02:21 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:02:22 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:02:22 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:02:22 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:02:22 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:02:22 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:02:37 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:02:37 WARN  no build target for: C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala
+2026.12.28 22:02:37 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:02:42 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:02:46 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:02:46 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:02:47 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:02:46 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:02:47 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:02:47 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:02:48 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:02:47 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:02:49 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:02:51 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:02:51 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:02:52 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:02:52 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:02:52 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:02:53 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:02:52 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:02:53 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:02:54 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:02:54 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:02:54 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:02:55 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:02:55 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:02:59 ERROR scalafmt: [3.11.5] C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala:1: error: [dialect scala213] `;` expected but `:` found
+object GameLogic:
+                ^
+2026.12.28 22:02:59 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:03:06 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:03:10 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:03:10 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:03:10 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:03:10 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:03:11 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:03:13 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:04:37 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:04:37 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:04:37 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:04:38 WARN  no build target for: C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala
+2026.12.28 22:04:38 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:04:40 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:04:46 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:04:56 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:04:56 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:04:56 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:04:58 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:04:58 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:04:58 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:04:58 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:04:58 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:00 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:01 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:01 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:01 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:01 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:01 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:02 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:07 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:07 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:09 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:09 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:11 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:11 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:11 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:12 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:12 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:12 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:13 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:13 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:14 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:13 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:14 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:13 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:16 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:16 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:16 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:17 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:17 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:18 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:17 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:18 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:18 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:18 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:18 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:18 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:21 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:21 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:22 ERROR scalafmt: [3.11.5] C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala:1: error: [dialect scala213] `;` expected but `:` found
+object GameLogic:
+                ^
+2026.12.28 22:05:22 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:24 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:24 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:30 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:30 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:30 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:30 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:30 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:31 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:31 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:33 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:34 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:34 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:34 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:34 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:34 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:35 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:35 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:35 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:37 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:42 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:42 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:42 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:44 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:44 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:44 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:44 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:45 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:05:45 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:06:13 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:06:13 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:06:13 WARN  no build target for: C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala
+2026.12.28 22:06:13 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\GameLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:06:16 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:06:16 WARN  no build target for: C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala
+2026.12.28 22:06:16 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:06:16 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:06:16 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:06:20 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:06:22 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:06:23 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:06:23 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:06:24 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:06:24 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:06:24 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:06:24 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:06:24 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:06:31 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:06:31 WARN  no build target for: C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala
+2026.12.28 22:06:31 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:06:31 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:06:31 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:06:37 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:06:42 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:06:42 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:06:43 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:06:43 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:06:49 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:06:49 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:06:49 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:06:51 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:06:52 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:06:52 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:06:53 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:06:53 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:06:53 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:06:53 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:06:59 WARN  no build target for: C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala
+2026.12.28 22:06:59 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:07:35 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:07:47 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:07:47 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:07:47 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:07:48 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:07:48 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:07:48 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:07:48 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:07:48 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:07:48 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:07:50 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:07:50 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:07:50 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:07:50 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:07:50 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:07:50 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:07:51 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:07:51 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:07:51 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:07:51 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:07:51 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:07:52 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:07:51 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:07:52 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:07:51 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:07:53 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:07:54 WARN  no build target for: C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala
+2026.12.28 22:07:54 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:07:57 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:05 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:08 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:08 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:08 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:08 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:10 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:10 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:10 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:11 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:11 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:11 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:11 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:11 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:11 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:11 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:13 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:13 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+Dec 28, 2026 10:08:14 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1198
+2026.12.28 22:08:13 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:15 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:15 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:15 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:15 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:15 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:15 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:16 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:16 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:16 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:16 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:16 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:16 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:21 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:21 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:21 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:21 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:21 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:21 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:21 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:21 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:22 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:22 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:22 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:22 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:22 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:23 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:23 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:23 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:24 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:24 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:24 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:26 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:26 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:26 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:26 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:26 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:26 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:27 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:27 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:27 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:27 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:29 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:29 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:31 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:31 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:31 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:32 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:32 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:31 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:38 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:51 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:51 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:51 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:55 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:55 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:55 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:55 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:55 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:57 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:57 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:57 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:58 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:58 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:58 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:08:58 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:00 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:00 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:00 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:00 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:00 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:00 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:01 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:02 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:02 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:03 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:03 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:03 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:04 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:04 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:05 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:05 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:05 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:05 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:05 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:09 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:09 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:11 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:11 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:12 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:12 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:12 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:12 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:12 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:12 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:12 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:13 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:14 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:14 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:21 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:23 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:23 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:24 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:24 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:24 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:24 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:26 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:26 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:26 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:26 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:26 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:27 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:27 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:27 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:27 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:27 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:27 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:28 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:28 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:30 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:31 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:31 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:32 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:32 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:32 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:34 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:34 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:34 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:34 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:09:39 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+Dec 28, 2026 10:09:41 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1442
+2026.12.28 22:10:50 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:10:50 WARN  no build target for: C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala
+2026.12.28 22:10:50 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:11:20 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+Exception in thread "pool-459-thread-1" java.lang.InterruptedException
+	at scala.meta.internal.metals.FutureCancelToken.checkCanceled(FutureCancelToken.scala:29)
+	at scala.meta.internal.pc.CompilerAccess.onCompilerJobQueue$$anonfun$1(CompilerAccess.scala:208)
+	at scala.meta.internal.pc.CompilerJobQueue$Job.run(CompilerJobQueue.scala:153)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026.12.28 22:11:20 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:11:20 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:11:31 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:11:32 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:11:32 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:11:33 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:11:33 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:11:36 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:11:39 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:11:40 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:11:40 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:11:40 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:11:41 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:11:41 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:11:46 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:11:47 ERROR scalafmt: [3.11.5] C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala:6: error: [dialect scala213] illegal start of simple expression
+  val initialState = GameState(
+  ^
+2026.12.28 22:12:53 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:12:53 WARN  no build target for: C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala
+2026.12.28 22:12:53 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:12:53 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:12:53 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:12:53 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala. Using presentation compiler with project's scala-library version: 3.3.8
+Dec 28, 2026 10:12:54 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1519
+2026.12.28 22:12:53 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:12:54 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:12:54 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:12:55 WARN  no build target for: C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala
+2026.12.28 22:12:55 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:12:55 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:13:21 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:13:21 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:13:21 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:13:21 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Gamestate.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:13:39 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:13:40 WARN  no build target for: C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala
+2026.12.28 22:13:39 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:13:40 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:13:39 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:14:26 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:14:34 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:14:38 ERROR scalafmt: [3.11.5] C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala:6: error: [dialect scala213] illegal start of simple expression
+  val initialState = GameState(
+  ^
+2026.12.28 22:14:41 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:14:42 WARN  no build target for: C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala
+2026.12.28 22:14:42 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:14:43 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 22:14:43 INFO  no build target found for C:\Users\Jana\Desktop\fp\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
