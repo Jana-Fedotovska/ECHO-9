@@ -2891,3 +2891,8 @@ INFO: Unsupported notification method: $/setTrace
 2026.11.27 21:53:36 INFO  no build target found for C:\Users\Lietotajs\Desktop\Jana\Functional programming\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
 2026.11.27 21:53:36 INFO  no build target found for C:\Users\Lietotajs\Desktop\Jana\Functional programming\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
 2026.11.27 21:54:12 INFO  no build target found for C:\Users\Lietotajs\Desktop\Jana\Functional programming\ECHO-9\src\main\scala\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.28 20:35:19 INFO  Tracing is disabled for protocol LSP. To enable tracing of incoming and outgoing JSON messages, create an empty file at c:\Users\Jana\Desktop\fp\ECHO-9\.metals\lsp.trace.json or C:\Users\Jana\AppData\Local\scalameta\metals\cache\lsp.trace.json
+2026.12.28 20:35:22 INFO  logging to files C:\Users\Jana\Desktop\fp\ECHO-9\.metals\metals.log
+2026.12.28 20:35:22 INFO  Started: Metals version 1.6.9 in folders 'C:\Users\Jana\Desktop\fp\ECHO-9' for client Visual Studio Code 1.151.1.
+2026.12.28 20:35:22 INFO  Memory monitor started
+2026.12.28 20:35:28 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.

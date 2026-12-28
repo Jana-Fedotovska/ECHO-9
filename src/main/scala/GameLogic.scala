@@ -1,16 +1,20 @@
 object GameLogic:
 
     def moveToRoom(
-        state: GameState,
-        destination: Room
-    ): GameState = 
-    if canEnter(state, destination) then
-        state.copy(
-        room = destination,
-        oxygen = math.max(0, state.oxygen - 5)
-        )
-    else
-        state
+    state: GameState,
+    destination: Room
+    ): GameState =
+     if state.room == destination then
+    state
+     else if state.oxygen <= 0 then
+    state
+        else if canEnter(state, destination) then
+    state.copy(
+      room = destination,
+      oxygen = math.max(0, state.oxygen - 5)
+    )
+        else
+    state
         
 
     def canEnter(
@@ -71,3 +75,22 @@ object GameLogic:
 
             case _ =>
                 state
+
+    def activateReactor(
+        state: GameState,
+        selectedCells: List[Int]
+    ): GameState =
+
+        val validSelection =
+            selectedCells.nonEmpty &&
+            selectedCells.distinct.size == selectedCells.size &&
+            selectedCells.forall(Puzzles.energyCells.contains)
+
+        if state.room == Room.Reactor &&
+            !state.reactorOnline &&
+            validSelection &&
+            Puzzles.isValidCombination(selectedCells)
+        then
+            state.copy(reactorOnline = true)
+        else
+            state

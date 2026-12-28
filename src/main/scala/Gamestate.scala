@@ -7,12 +7,14 @@ enum Room:
 case class GameState(
     room: Room,
     oxygen: Int,
-    inventory:Set[String]
+    inventory: Set[String],
+    reactorOnline: Boolean = false
 )
 
 enum Action:
-    case InspectRoom
-    case CollectKeycard
-    case EnterReactor
-    case CheckInventory
-    case ExitGame
+  case InspectRoom
+  case CollectKeycard
+  case EnterReactor
+  case CheckInventory
+  case ActivateReactor
+  case ExitGame
